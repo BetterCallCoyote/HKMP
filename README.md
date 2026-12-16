@@ -187,8 +187,6 @@ Not at the moment. HK:MP is free to download and play, and your Lua game modes a
 
 ## 🙏 Credits
 
-- **[SDmodding](https://github.com/SDmodding)** — sneakyevil and the Sleeping Dogs modding community, for their engine SDK research and the fast boot. HK:MP is released **with their permission**. Thank you!
-- **[MinHook](https://github.com/TsudaKageyu/minhook)** (Tsuda Kageyu, BSD-2) and **[MoonSharp](https://www.moonsharp.org)** (Marco Mastropaolo, BSD-3). Full notices in `LICENCIAS.txt` inside the download.
 - Inspired by the legendary **SA-MP** community.
 
 ## ⚖️ Legal
