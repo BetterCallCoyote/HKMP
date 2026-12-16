@@ -1,0 +1,5 @@
+# Lista publica de servidores de HK:MP / HK:MP public server list
+# El panel lee este archivo (pestana Internet) y pregunta a cada servidor si esta encendido.
+# Una direccion por linea: IP-o-nombre:puerto   # comentario (nombre del servidor)
+# Para aparecer aqui, abre un Issue "Anadir mi servidor" en esta pagina.
+# One address per line: host:port   # comment. To be listed, open an "Add my server" issue.
