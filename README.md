@@ -99,13 +99,24 @@
 
 ## 🌐 Host a server
 
-The **`HKMP-Server`** folder in the zip is a standalone server:
+Just want to play with friends? Use **Create server** in the launcher: one click, no setup.
 
-1. Run `HKMP-Server.exe`. It starts with the **`freeroam`** mode and a default `server.cfg`.
-2. To be reachable from the internet, open port **7777 (TCP and UDP)** on your router (or set `upnp 1` in `server.cfg`), or play over Radmin VPN.
-3. Want your server on the launcher's **Internet** list? Open an [**Add my server**](../../issues/new/choose) issue.
+For an **always-on dedicated server** (like `samp-server.exe`), grab the **server package**: **`HKMP-Server-x.y.z.zip`** from [**Releases**](../../releases/latest). It is small (~0.5 MB) and **does not need the game** — any Windows 10/11 PC will do.
 
-Read `HKMP-Server\LEEME-SERVIDOR.txt` for every option (max players, password, game mode, time, weather, view distance, damage, respawn…).
+1. Extract it and edit **`server.cfg`**: name, port, max players, password, RCON password, game mode, welcome message, tags and description.
+2. Run **`HKMP-Server.exe`**. It starts with the **`freeroam`** mode and shows the addresses players can connect to.
+3. To be reachable from the internet, open port **7777 (TCP and UDP)** on your router (or set `upnp 1` in `server.cfg`), or play over Radmin VPN.
+4. Want your server on the launcher's **Internet** list? Make sure someone outside your home can join, then open an [**Add my server**](../../issues/new/choose) issue.
+
+| File / folder | What it is |
+|---|---|
+| `HKMP-Server.exe` | The dedicated server (console with RCON commands: `players`, `kick`, `ban`, `say`, `gmx`, `cmdlist`…) |
+| `server.cfg` | All the options: max players, password, time, weather, traffic, view distance, damage, respawn… |
+| `gamemodes\` | `freeroam` (default) and a `roleplay` example, as `.lua` source and compiled `.hkm` |
+| `include\` | Docs, ID tables (skins, vehicles, weapons, icons, pickups) and VS Code autocomplete |
+| `hkmp-compiler.exe` | Compiles your `.lua` game mode into a `.hkm` file |
+
+Read `LEEME-SERVIDOR.txt` inside the package for every option.
 
 ## 🧠 Lua scripting
 

@@ -99,13 +99,24 @@
 
 ## 🌐 Montar un servidor
 
-La carpeta **`HKMP-Server`** del zip es un servidor independiente:
+¿Solo quieres jugar con amigos? Usa **Crear servidor** en el panel: un clic y listo.
 
-1. Abre `HKMP-Server.exe`. Arranca con el modo **`freeroam`** y un `server.cfg` por defecto.
-2. Para que se pueda entrar desde internet, abre el puerto **7777 (TCP y UDP)** en tu router (o pon `upnp 1` en `server.cfg`), o jugad por Radmin VPN.
-3. ¿Quieres que tu servidor salga en la pestaña **Internet** del panel? Abre un issue [**Añadir mi servidor**](../../issues/new/choose).
+Para un **servidor dedicado siempre encendido** (como `samp-server.exe`), baja el **paquete del servidor**: **`HKMP-Server-x.y.z.zip`** en [**Releases**](../../releases/latest). Ocupa poco (~0,5 MB) y **no necesita el juego**: vale cualquier PC con Windows 10/11.
 
-En `HKMP-Server\LEEME-SERVIDOR.txt` está cada opción (jugadores máximos, contraseña, modo de juego, hora, clima, distancia de visión, daño, reaparición…).
+1. Descomprímelo y edita **`server.cfg`**: nombre, puerto, jugadores máximos, contraseña, contraseña de RCON, modo de juego, mensaje de bienvenida, etiquetas y descripción.
+2. Abre **`HKMP-Server.exe`**. Arranca con el modo **`freeroam`** y te dice las direcciones a las que se pueden conectar.
+3. Para que se pueda entrar desde internet, abre el puerto **7777 (TCP y UDP)** en tu router (o pon `upnp 1` en `server.cfg`), o jugad por Radmin VPN.
+4. ¿Quieres salir en la pestaña **Internet** del panel? Comprueba que alguien de fuera de tu casa puede entrar y abre un issue [**Añadir mi servidor**](../../issues/new/choose).
+
+| Archivo / carpeta | Qué es |
+|---|---|
+| `HKMP-Server.exe` | El servidor dedicado (consola con comandos RCON: `players`, `kick`, `ban`, `say`, `gmx`, `cmdlist`…) |
+| `server.cfg` | Todas las opciones: jugadores, contraseña, hora, clima, tráfico, distancia de visión, daño, reaparición… |
+| `gamemodes\` | `freeroam` (por defecto) y un ejemplo de `roleplay`, en `.lua` y compilados en `.hkm` |
+| `include\` | Documentación, tablas de ids (skins, coches, armas, iconos, pickups) y autocompletado para VS Code |
+| `hkmp-compiler.exe` | Compila tu modo `.lua` en un archivo `.hkm` |
+
+En `LEEME-SERVIDOR.txt`, dentro del paquete, está cada opción.
 
 ## 🧠 Programar en Lua
 
